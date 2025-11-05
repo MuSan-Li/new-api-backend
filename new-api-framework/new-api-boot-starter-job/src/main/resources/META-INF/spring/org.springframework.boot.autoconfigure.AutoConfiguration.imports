@@ -1,0 +1,2 @@
+com.newapi.framework.quartz.config.YudaoQuartzAutoConfiguration
+com.newapi.framework.quartz.config.YudaoAsyncAutoConfiguration

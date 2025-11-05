@@ -1,0 +1,6 @@
+com.newapi.framework.apilog.config.YudaoApiLogAutoConfiguration
+com.newapi.framework.jackson.config.YudaoJacksonAutoConfiguration
+com.newapi.framework.swagger.config.YudaoSwaggerAutoConfiguration
+com.newapi.framework.web.config.YudaoWebAutoConfiguration
+com.newapi.framework.xss.config.YudaoXssAutoConfiguration
+com.newapi.framework.banner.config.YudaoBannerAutoConfiguration

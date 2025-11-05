@@ -1,0 +1,3 @@
+com.newapi.framework.security.config.YudaoSecurityAutoConfiguration
+com.newapi.framework.security.config.YudaoWebSecurityConfigurerAdapter
+com.newapi.framework.operatelog.config.YudaoOperateLogConfiguration

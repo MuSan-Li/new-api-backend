@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <parent>
+        <artifactId>new-api-backend</artifactId>
+        <groupId>com.new.api</groupId>
+        <version>${revision}</version>
+    </parent>
+
+    <packaging>pom</packaging>
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>new-api-common</module>
+        <module>new-api-boot-starter-mybatis</module>
+        <module>new-api-boot-starter-redis</module>
+        <module>new-api-boot-starter-web</module>
+        <module>new-api-boot-starter-security</module>
+        <module>new-api-boot-starter-websocket</module>
+
+        <module>new-api-boot-starter-monitor</module>
+        <module>new-api-boot-starter-protection</module>
+        <module>new-api-boot-starter-job</module>
+        <module>new-api-boot-starter-mq</module>
+        <module>new-api-boot-starter-excel</module>
+        <module>new-api-boot-starter-biz-tenant</module>
+        <module>new-api-boot-biz-data-permission</module>
+        <module>new-api-boot-starter-biz-ip</module>
+    </modules>
+
+    <artifactId>new-api-framework</artifactId>
+    <description>
+        该包是技术组件，每个子包，代表一个组件。每个组件包括两部分：
+        1. core 包：是该组件的核心封装
+        2. config 包：是该组件基于 Spring 的配置
+
+        技术组件，也分成两类：
+        1. 框架组件：和我们熟悉的 MyBatis、Redis 等等的拓展
+        2. 业务组件：和业务相关的组件的封装，例如说数据字典、操作日志等等。
+        如果是业务组件，Maven 名字会包含 biz
+    </description>
+
+
+</project>

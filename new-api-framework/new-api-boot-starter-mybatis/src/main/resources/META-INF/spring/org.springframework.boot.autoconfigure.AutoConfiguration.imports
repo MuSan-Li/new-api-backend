@@ -1,0 +1,3 @@
+com.newapi.framework.datasource.config.YudaoDataSourceAutoConfiguration
+com.newapi.framework.mybatis.config.YudaoMybatisAutoConfiguration
+com.newapi.framework.translate.config.YudaoTranslateAutoConfiguration

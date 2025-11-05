@@ -1,0 +1,2 @@
+com.newapi.framework.redis.config.YudaoRedisAutoConfiguration
+com.newapi.framework.redis.config.YudaoCacheAutoConfiguration

@@ -1,0 +1,4 @@
+com.newapi.framework.idempotent.config.YudaoIdempotentConfiguration
+com.newapi.framework.lock4j.config.YudaoLock4jConfiguration
+com.newapi.framework.ratelimiter.config.YudaoRateLimiterConfiguration
+com.newapi.framework.signature.config.YudaoApiSignatureAutoConfiguration

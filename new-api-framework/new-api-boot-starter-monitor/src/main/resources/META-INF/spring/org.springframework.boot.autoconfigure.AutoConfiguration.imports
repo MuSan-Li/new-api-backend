@@ -1,0 +1,2 @@
+com.newapi.framework.tracer.config.YudaoTracerAutoConfiguration
+com.newapi.framework.tracer.config.YudaoMetricsAutoConfiguration
